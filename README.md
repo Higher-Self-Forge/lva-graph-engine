@@ -1,42 +1,43 @@
-# LVA Graph Engine (Acceso Restringido)
+# LVA Graph Engine — Acceso Restringido
 
-![Status](https://img.shields.io/badge/Estado-Restringido-red) ![License](https://img.shields.io/badge/Licencia-Propietario-blue) ![Compliance](https://img.shields.io/badge/Conformidad-IR_v1.0-green)
+![Estado](https://img.shields.io/badge/Estado-Restringido-red)
+![Licencia](https://img.shields.io/badge/Licencia-Propietario-blue)
+![Conformidad](https://img.shields.io/badge/Conformidad-IR_v1.0-green)
 
-**Clasificación:** Implementación de Referencia Industrial  
-**Lenguaje:** Rust (Memory Safe / Determinista)  
-**Nivel de Conformidad:** IR Core Standard v1.0  
-**Ciclo de Vida:** LTS (Long Term Support) / Activo
+**Clasificación:** Implementación de Referencia (grado industrial)  
+**Lenguaje:** Rust  
+**Nivel de conformidad:** IR Core Standard v1.0  
+**Ciclo de vida:** LTS / Activo  
+**Estatus del código:** Propietario / Licenciado (no público)
 
-## Descripción General
+## Propósito de este repositorio público
 
-El `lva-graph-engine` es el núcleo computacional de alto rendimiento que operacionaliza el Estándar **IR (Inteligencia Recíproca) v1.0**.
+Este repositorio funciona como **punto de referencia y canal de solicitud de acceso**.  
+El **código fuente** y materiales técnicos detallados se mantienen bajo **custodia controlada** para revisión autorizada y/o licenciamiento institucional.
 
-Diseñado para **Infraestructura Soberana**, este motor permite:
-*   **Operación Offline-First:** Procesamiento completo de grafos y lógica de negocio sin dependencia de conectividad a internet ni servicios en la nube.
-*   **Eficiencia en Hardware Restringido:** Optimizado para entornos de computación distribuida con recursos limitados (<8GB RAM), típico de nodos institucionales locales.
-*   **Integridad Criptográfica:** Implementación nativa de los protocolos de "Kill Switch Físico" y validación "Ayni Algorítmico" definidos en el estándar.
+## Descripción general (alto nivel)
 
-## Protocolos de Acceso y Soberanía
+`lva-graph-engine` es un motor de grafos de alto rendimiento orientado a operación **offline-first**, diseñado para escenarios institucionales con conectividad limitada y recursos acotados.
 
-Debido a la naturaleza de **"Doble Uso"** (Dual-Use) de esta tecnología y en estricto cumplimiento de los protocolos de **Soberanía de Datos** y el **Convenio 169 de la OIT**, el código fuente de este motor **NO ES PÚBLICO**.
+Incluye mecanismos de **control e integridad** contemplados por el estándar (p. ej., “Kill Switch físico”) y soporta verificación basada en evidencia.
 
-Nos adherimos al modelo de "Seguridad por Verificación": el *Estándar de Gobernanza* es público, pero el *Núcleo Operativo* se mantiene bajo custodia para prevenir la replicación no autorizada de mecanismos de defensa soberana.
+## Acceso
 
-### ¿Quién tiene acceso a este código?
+El acceso puede concederse a:
+1. **Auditores/revisores institucionales verificados**, para fines de evaluación, diligencia debida y/o certificación.
+2. **Socios/operadores licenciados**, bajo acuerdo formal.
 
-El acceso al código fuente y a los artefactos binarios se concede exclusivamente a:
+## Solicitud de acceso
 
-1.  **Auditores Institucionales:** Revisores técnicos verificados (ej. ProCiencia, CGR, Indecopi) para fines de diligencia debida y certificación.
-2.  **Socios Licenciados:** Operadores con un acuerdo comercial firmado o convenios de Valorización de Resultados de Investigación (VRA).
+- **Licenciamiento institucional / revisión autorizada:** [https://higherself.ai](https://higherself.ai)  
+- **Investigación y pilotos:** [https://q-ori.pe](https://q-ori.pe)  
 
-## Solicitud de Acceso
+(Asunto sugerido: “Solicitud de acceso — lva-graph-engine — revisión IR v1.0”)
 
-Para solicitar una copia de revisión, documentación de API o llaves de licencia institucional, por favor contacte directamente a **Higher Self Forge Ltd**.
+## Especificación normativa pública
 
-*   **Licenciamiento Institucional:** [https://higherself.ai](https://higherself.ai)
-*   **Investigación y Pilotos:** [https://q-ori.pe](https://q-ori.pe)
-
-> *Nota: Para las definiciones normativas públicas, esquemas JSON y plantillas de gobernanza, visite el repositorio oficial del [Estándar IR v1.0](https://github.com/Higher-Self-Forge/ir-core-standard).*
+Para definiciones normativas públicas, esquemas y plantillas de gobernanza:
+- [https://github.com/Higher-Self-Forge/ir-core-standard](https://github.com/Higher-Self-Forge/ir-core-standard)
 
 ---
 © 2026 Higher Self Forge Ltd. Todos los derechos reservados.
